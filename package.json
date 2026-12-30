@@ -23,7 +23,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.14.0",
-    "next": "16.2.6",
+    "next": "16.5.3",
     "next-auth": "^4.24.14",
     "next-intl": "^4.11.2",
     "prisma": "^7.8.0",
